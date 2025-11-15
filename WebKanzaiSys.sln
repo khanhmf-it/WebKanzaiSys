@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebKanzaiSys", "WebKanzaiSys\WebKanzaiSys.csproj", "{7A8716F0-9B8B-4502-B551-0C0F2270DE6D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A8716F0-9B8B-4502-B551-0C0F2270DE6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A8716F0-9B8B-4502-B551-0C0F2270DE6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A8716F0-9B8B-4502-B551-0C0F2270DE6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A8716F0-9B8B-4502-B551-0C0F2270DE6D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4BFE98C5-12D6-4D5F-B46F-66522582528F}
+	EndGlobalSection
+EndGlobal

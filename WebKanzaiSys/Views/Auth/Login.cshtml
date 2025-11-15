@@ -1,0 +1,107 @@
+﻿@{
+    Layout = null;
+    //#3674B5
+// #578FCA
+// #F5F0CD
+// #FADA7A
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - Hệ thống</title>
+    <link rel="stylesheet" href="~/css/login.css" />
+</head>
+<body>
+    <div class="login-container">
+        <!-- Phần bên trái - Thông tin giới thiệu -->
+        <div class="login-left">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="~/img/icons/brands/asana.png" alt="Asana Icon" style="width:32px;height:32px;" />
+                </div>
+                <div class="logo-text">Kanzai Website</div>
+            </div>
+            <div class="welcome-text">
+                <h1>Chào mừng trở lại!</h1>
+                <p>Đăng nhập vào tài khoản của bạn để tiếp tục sử dụng hệ thống của chúng tôi.</p>
+            </div>
+
+        </div>
+
+        <!-- Phần bên phải - Form đăng nhập -->
+        <div class="login-right">
+            <div class="login-form">
+                <div class="form-title">
+                    <h2>Đăng nhập</h2>
+                    <p>Nhập thông tin đăng nhập của bạn</p>
+                </div>
+
+                <form id="loginForm" method="post">
+                    <div class="form-group">
+                        <label for="email" class="form-label">ADID</label>
+                        <div class="input-group">
+                            <input type="text" id="adid" name="adid" class="form-control" placeholder="ADID" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" class="form-label">Mật khẩu</label>
+                        <div class="input-group">
+                            <input type="password" id="password" name="password" class="form-control" placeholder="Nhập mật khẩu" required>
+                            <button type="button" class="password-toggle" id="togglePassword">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember" name="remember">
+                            <label for="remember">Ghi nhớ đăng nhập</label>
+                        </div>
+                        <a href="#" class="forgot-password">Quên mật khẩu?</a>
+                    </div>
+
+                    <button type="submit" class="btn-login">Đăng nhập</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Hiển thị/ẩn mật khẩu
+        document.getElementById('togglePassword').addEventListener('click', function() {
+            const passwordInput = document.getElementById('password');
+            const icon = this.querySelector('i');
+
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                icon.classList.remove('fa-eye');
+                icon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                icon.classList.remove('fa-eye-slash');
+                icon.classList.add('fa-eye');
+            }
+        });
+
+        // Xử lý form đăng nhập
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('adid').value;
+            const password = document.getElementById('password').value;
+
+            // Giả lập xử lý đăng nhập
+            if (email && password) {
+                alert('Đăng nhập thành công!');
+                // Trong thực tế, bạn sẽ gửi dữ liệu đến server tại đây
+            } else {
+                alert('Vui lòng điền đầy đủ thông tin!');
+            }
+        });
+    </script>
+</body>
+</html>
