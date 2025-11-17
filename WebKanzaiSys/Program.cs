@@ -1,4 +1,4 @@
-﻿var builder = WebApplication.CreateBuilder(args);
+var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
@@ -22,15 +22,15 @@ app.UseAuthorization();
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Auth}/{action=Login}");
+    pattern: "{controller=Home}/{action=Index}");
 
 app.Run();
-//TÌM KIẾM
-//NGUỒN DỮ LIỆU
-//TẠO MÃ
-//TÍNH TOÁN SỐ LƯỢNG
-//YÊU CẦU BÁO GIÁ
-//LỰA CHỌN NHÀ CUNG CẤP
-//YÊU CẦU HÀNG HÓA
-//PHÁT HÀNH - QUẢN LÝ PO
-//QUẢN LÝ KHO
+//T�M KI?M
+//NGU?N D? LI?U
+//T?O M�
+//T�NH TO�N S? L??NG
+//Y�U C?U B�O GI�
+//L?A CH?N NH� CUNG C?P
+//Y�U C?U H�NG H�A
+//PH�T H�NH - QU?N L� PO
+//QU?N L� KHO
